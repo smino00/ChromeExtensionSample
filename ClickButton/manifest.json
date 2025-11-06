@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Extension Sample",
+  "version": "1.0",
+  "description": "Just a simple Chrome extension.",
+  "action": {
+    "default_title": "Click the button"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "permissions": ["scripting", "activeTab"]
+}
